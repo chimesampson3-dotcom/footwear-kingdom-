@@ -1,0 +1,82 @@
+*{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+  height:100vh;
+  background: linear-gradient(135deg,#FF2400,#FFC0CB);
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  
+  
+  
+}
+.form-container{
+  background:#FFFFFF;
+  width: 300px;
+  padding:30px;
+  border-radius: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.form-container h3{
+  margin-bottom: 20px;
+  text-align: center;
+  
+  
+}
+.form-container h2{
+  margin-bottom: 20px;
+  color: #000080;
+  text-align: center;
+  
+}
+.form-group{
+  text-align: left;
+  margin-bottom: 20px;
+  
+
+}
+.form-group label{
+  display: block ;
+  margin-bottom:8px;
+  font-weight: bold;
+  color :#333;
+  
+}
+.form-group input{
+  width:100%;
+  padding:10px;
+  border:2px solid #ddd;
+  border-radius:8px;
+  
+}
+.form-group input: focus{
+  border-color:#ff6;
+  outline: none ;
+  box-shadow:0 0 8px rgba(255 107 0.15);
+} 
+.form-group button{
+  width:100;
+  broder-radius:50px;
+  color:#ff0000;
+  padding:12px;
+  background-color #006400;
+  font-weight: bold;
+  cursor: pointer;
+}
+span{
+  font-size:15px;
+  
+}
+span a{
+  color:#0000CD;
+  text-decoration: none;
+  text-align: center;
+  
+}
+.text{
+  text-align: center;
+}
